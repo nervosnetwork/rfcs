@@ -381,3 +381,8 @@ $ git checkout abdcb117b512e35910fa8e30241a7a354e5cacf0
 $ git submodule update --init --recursive
 $ make all-via-docker
 ```
+
+## Gotchas
+
+- A transaction that runs the deployed xUDT script is limited to 2,048 inputs,
+  of any lock or type.
